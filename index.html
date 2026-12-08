@@ -334,7 +334,14 @@ View Conference Presentation
 </p>
 
 </section>
+<section id="wordcounter">
 
+    <h2>Word Count</h2>
+
+    <p id="wordCount">Calculating word count...</p>
+
+</section>
+    
 <footer id="references">
 
 <h2>References</h2>
@@ -364,6 +371,24 @@ Brocklehurst, A. and Barakos, G.N. (2013) <i>A Review of Helicopter Rotor Blade 
 </ol>
 
 </footer>
-    
+   
+    <script>
+
+let articleText = "";
+
+articleText += document.getElementById("introduction").innerText;
+articleText += document.getElementById("aerodynamics").innerText;
+articleText += document.getElementById("design").innerText;
+articleText += document.getElementById("performance").innerText;
+articleText += document.getElementById("future").innerText;
+articleText += document.getElementById("conclusion").innerText;
+
+let words = articleText.trim().split(/\s+/).length;
+
+document.getElementById("wordCount").innerHTML =
+"Main Article Word Count: " + words;
+
+</script>
+
 </body>
 </html>
